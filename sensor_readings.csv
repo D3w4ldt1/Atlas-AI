@@ -1,0 +1,8 @@
+temperature,vibration,pressure
+68,2.1,101
+70,2.3,103
+,2.0,100
+72,INVALID,104
+71,2.2,
+NaN,2.5,105
+75,2.8,107
